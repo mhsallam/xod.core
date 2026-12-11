@@ -1,4 +1,15 @@
-﻿# XOD for (.NETCore)
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+>
+> Active development has moved to **[mhsallam/xod](https://github.com/mhsallam/xod)** (XOD 2.x for modern .NET).
+>
+> - **Repository:** https://github.com/mhsallam/xod
+> - **NuGet package:** [`Xod`](https://www.nuget.org/packages/Xod) (`dotnet add package Xod`)
+> - **Documentation:** https://xod.sabaeon.com/docs/
+>
+> This repository is kept read-only for historical reference.
+
+# XOD for (.NETCore)
 Fast xml-based object-oriented relational thread-safe embedded database
 ![XOD](https://raw.githubusercontent.com/mhsallam/xod.core/master/logo.jpg)
 
@@ -147,6 +158,5 @@ namespace XodConsoleApplication
 * [Video 1](https://www.youtube.com/watch?v=wdvbsG2bjJc)
 * [Video 2](https://www.youtube.com/watch?v=JESli9kbsv0)
 
-## .NET Framework Version
-This repository targets .NET Framework as well as .NET Core, but if you want .NET Framework only version please follow this link
-* [mhsallam/XOD](https://github.com/mhsallam/xod)
+## Moved to mhsallam/xod
+Active development (XOD 2.x) lives at [mhsallam/xod](https://github.com/mhsallam/xod). The original 2017 .NET Framework code is kept on its [`legacy`](https://github.com/mhsallam/xod/tree/legacy) branch.
